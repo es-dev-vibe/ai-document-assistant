@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Архив",
+      "hasCanvas": false,
+      "bodyTextLen": 903,
+      "bodyTextHash": "619982f0dd6cecfd252743885ac52b69e1a7058b52392a2a67b06a9878955d34",
+      "bodyTextPrefix": "Архив 3 документа · 10 фрагментов API-ключ Grok Запросы История ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Архив",
+      "hasCanvas": false,
+      "bodyTextLen": 579,
+      "bodyTextHash": "55c544a9e7578f1e1ef969afc0b51d23b1df9010d8d9c75a0ad18cc76f631c12",
+      "bodyTextPrefix": "Архив 3 документа · 10 фрагментов API-ключ Grok Корпус Ответ Цит",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
